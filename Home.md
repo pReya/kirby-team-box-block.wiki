@@ -4,5 +4,8 @@ Welcome to the kirby-team-box-block wiki!
 
 Text
 
+## Headline 2
+
+More Text
 
 ### Headline 3
